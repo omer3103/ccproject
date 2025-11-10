@@ -1,0 +1,21 @@
+fin deep current
+    teeth a tag 5 waveend
+    teeth b tag 10 waveend
+    teeth total tag 0 waveend
+
+    bite gape a waveend
+    bite gape b waveend
+
+    swim gape a hunt b gape current
+        total tag a chomp b waveend
+    eff
+@123#
+    check gape a hunt b gape current
+        total tag a gnaw b waveend
+    eff
+
+    hide gape "Result is " chomp total waveend
+
+    surface 0 waveend
+eff
+
